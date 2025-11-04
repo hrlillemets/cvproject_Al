@@ -3,44 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV</title>
-    <link> rel="stylesheet" href="css/style.css"
+    <title>CV_Alexander</title>
+    <link rel="stylesheet" href="css/style.css">
     <script src="https://kit.fontawesome.com/3542d42787.js" crossorigin="anonymous"></script>
+    <style>
+        
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+        }
+
+        
+        header {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 50vh; 
+        }
+
+        .header-image-container img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        h1.title {
+            font-size: 2.5rem;
+            margin: 10px 0;
+        }
+
+        p.subtitle {
+            font-size: 1.5rem;
+            margin: 5px 0 15px 0;
+        }
+
+        .contact-info span {
+            display: block;
+            margin: 5px 0;
+            font-size: 1.2rem;
+        }
+
+        hr {
+            margin: 20px 0;
+            border: 0;
+            border-top: 1px solid #ccc;
+        }
+
+        
+        .summary-text,
+        .workplace-description,
+        .education2,
+        .education3,
+        .eesti,
+        .inglise,
+        .vene,
+        .Virtuaalmasinad,
+        .Office365,
+        .Arvutidiagnoos,
+        .Arvutikokkupanek,
+        .Networking,
+        .3Dmodelleerimine,
+        .tarkvarariistvara,
+        .huvid {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        
+        .title2, .title3, .title4, .title5, .title6, .title7, .title8, .Title9, .Title10, .title11, .title12 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .copyright {
+            margin-top: 5px;
+            font-size: 0.8rem;
+        }
+
+        
+        .dates, .dates1, .workplace-name {
+            font-size: 1rem;
+        }
+    </style>
 </head>
 <body>
     <div class="container">
 
         <!-- Header -->
         <header>
-            <div class="header-container">
-
-                <div class="header-image-container">
-                    <img src="pexels-dshanp-2876486 (1).jpg" alt="profiilipilt"
-                ></div>
-           
+            <div class="header-image-container">
+                <img src="images/kakamees.jpg" alt="profiilipilt">
+            </div>
+       
             <div class="profile">
                 <h1 class="title">Alexander Lillemets</h1>
                 <p class="subtitle">CV</p>
             
                 <ul class="contact-info">
                     <span><i class="fa-solid fa-person"></i>Mees (18.09.2007)</span>
-                    <span><i class="fa-solid fa-phone"></i>+372 54541010</span>
+                    <span><i class="fa-solid fa-phone"></i>+372 67676969</span>
                     <span><i class="fa-solid fa-envelope"></i>email@gmail.com</span>
                 </ul>
-            
             </div>
-            <hr>
         </header>
+
+        <hr>
 
         <!-- Main -->
         <main>
 
-            <section id="summary">
-                <h2 class="title2"></h2>
-                <p class="summary-text">Kirjuta kokkuvõte</p>
-
-            <hr>    
-            </section>
+            
 
              <section id="experience">
                 <h2 class="title3">Töökogemus</h2>
@@ -49,11 +145,10 @@
                     <h3 class="title4">IT-Spetsialist</h3>
                     <p class="workplace-name">Mercantec</p>
                     <p class="dates">02.2025 - 05.2025</p>
-                    <p class="workplace-description"> Võrgu ehitamine, kaugtöölaua süsteemi ehitus koolile, töö dokumenteerimine</p>
-                
+                    <p class="workplace-description">Võrgu ehitamine, kaugtöölaua süsteemi ehitus koolile, töö dokumenteerimine</p>
                 </article>
 
-            <hr>    
+                <hr>    
             </section>
 
              <section id="education">
@@ -70,7 +165,7 @@
                     <p class="education3">Põhiharidus</p>                    
                 </article>
 
-            <hr>    
+                <hr>    
             </section>
 
              <section id="skills">
@@ -81,12 +176,11 @@
                     <p class="eesti">Eesti keel - emakeel</p>
                     <p class="inglise">Inglise keel - C1</p>
                     <p class="vene">Vene keel - A2</p>
-         
                 </article>
                 <article>
                     <h3 class="Title10">Arvutioskused</h3>
                     <p class="Virtuaalmasinad">Virtuaalmasinate installimine, kasutamine, importimine, eksportimine</p>
-                    <p class="Office365">Office 365 kasutus(Excel, Word, Powerpoint jne.)</p>
+                    <p class="Office365">Office 365 kasutus (Excel, Word, Powerpoint jne.)</p>
                     <p class="Arvutidiagnoos">Arvuti diagnoosimine</p>
                     <p class="Arvutikokkupanek">Arvuti lahtivõtt, kokkupanek</p>
                     <p class="Networking">Võrkude seadistamine, haldamine</p>
@@ -94,7 +188,7 @@
                     <p class="tarkvarariistvara">Tarkvara ja riistvara teadmine</p>            
                 </article>
 
-             <hr>    
+                <hr>    
             </section>
 
              <section id="license">
@@ -103,38 +197,26 @@
                 <article>
                     <h3 class="autoload">B-kategooria</h3>  
                 </article>
+            </section>
 
-                </section>
-
-                <section id="Hobid ja huvid">
+            <section id="Hobid ja huvid">
                 <h2 class="title12">Hobid ja huvid</h2>
                                 
                 <article>
-                    <p class="huvid">Meeldib rattaga sõita, käin maadluses, käin jõusaalis, jalutan koeraga</h3>  
+                    <p class="huvid">Meeldib rattaga sõita, käin maadluses, käin jõusaalis, jalutan koeraga, ning toimetan arvutis</p>  
                 </article>
+            </section>
 
-                </section>
         <!-- Footer -->
         <footer>
-
             <div class="footer">
                 <p class="footer">03.11.2025</p>
-            </div>>
-
+            </div>
             <div class="copyright">
                 <span id="copyright">2025 &#169;</span>
             </div>
-
-
         </footer>
 
     </div>
-
-
-
-
-
-
-
 </body>
 </html>
